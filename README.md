@@ -70,7 +70,7 @@ simulator is reachable at `/index.html`.
   they don't own), strict zod validation of the snapshot shape (including a
   sum-of-block-sizes integrity check), and a 20-simulations-per-account cap.
 
-## 3D push (task 2)
+## 3D push 
 
 The simulator page (`index.html`) deliberately did not get decorative 3D
 treatment — it's a dense functional tool with its own established terminal
