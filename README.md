@@ -55,7 +55,7 @@ simulator is reachable at `/index.html`.
   cookies, rate limiting, account lockout, zod validation).
 - Dashboard showing the signed-in user's saved simulations.
 
-**Saved simulations (the actual reason for having accounts)**
+**Saved simulations **
 - The simulator page (`index.html`) has a "MY ACCOUNT" panel in the sidebar:
   name a snapshot, click Save, it's stored against your account. Signed-out
   visitors see a "sign in to save" prompt instead — the simulator itself
@@ -70,7 +70,7 @@ simulator is reachable at `/index.html`.
   they don't own), strict zod validation of the snapshot shape (including a
   sum-of-block-sizes integrity check), and a 20-simulations-per-account cap.
 
-## 3D push (task 2)
+## 3D push 
 
 The simulator page (`index.html`) deliberately did not get decorative 3D
 treatment — it's a dense functional tool with its own established terminal
