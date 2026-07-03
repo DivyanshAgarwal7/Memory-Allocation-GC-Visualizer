@@ -55,7 +55,7 @@ simulator is reachable at `/index.html`.
   cookies, rate limiting, account lockout, zod validation).
 - Dashboard showing the signed-in user's saved simulations.
 
-**Saved simulations (the actual reason for having accounts)**
+**Saved simulations **
 - The simulator page (`index.html`) has a "MY ACCOUNT" panel in the sidebar:
   name a snapshot, click Save, it's stored against your account. Signed-out
   visitors see a "sign in to save" prompt instead — the simulator itself
