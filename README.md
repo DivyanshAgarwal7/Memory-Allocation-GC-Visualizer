@@ -117,7 +117,7 @@ Script tags were already correctly placed at the end of `<body>` (non-
 blocking) and stylesheet `<link>`s in `<head>` (correct, intentionally
 render-blocking) from the start — no change needed there.
 
-## How this maps to the security checklist you pasted
+## How this maps to the security checklist 
 
 Your checklist assumes a Node app with a database — that infrastructure
 **now exists**. Here's the honest status:
