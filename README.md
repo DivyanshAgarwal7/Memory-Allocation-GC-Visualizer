@@ -244,7 +244,7 @@ traced every code path by hand, but "the full request cycle actually works"
 is unverified by me this round. This is a sandbox limitation, not a problem
 with the dependency choice — `npm install` should work normally for you.
 
-## Scoped out for now (explicit, not forgotten)
+## Scoped out for now 
 
 - Sharing a saved simulation, or any multi-user features.
 - Email verification on signup (anyone can sign up with any email address
