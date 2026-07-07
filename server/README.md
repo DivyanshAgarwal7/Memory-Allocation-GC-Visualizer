@@ -4,14 +4,14 @@ Node.js + Express API that handles signup, login, sessions, password reset,
 saved simulations, and serves the frontend (`../frontend`). SQLite database,
 created automatically on first run.
 
-## 1. Install dependencies
+
 
 ```bash
 cd server
 npm install
 ```
 
-## 2. Configure environment
+
 
 ```bash
 cp .env.example .env
